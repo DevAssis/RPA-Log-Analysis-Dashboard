@@ -1,0 +1,5 @@
+{
+  "name": "RPA Log Analysis Dashboard",
+  "description": "An intelligent web tool that uses Gemini to analyze RPA log files (JSON, CSV, TXT, etc.) and automatically generates a visual dashboard with KPIs and charts for observability and volumetric analysis.",
+  "requestFramePermissions": []
+}
